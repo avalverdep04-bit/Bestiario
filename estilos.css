@@ -1,0 +1,565 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-image: url("imagenes/fondo1proyecto.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #E9E1D1;
+    font-family: Georgia, serif;
+}
+
+
+
+/* CABECERA */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 7%;
+    background-color: rgba(10, 12, 20, 0.75);
+    border-bottom: 1px solid #B88B4E;
+    position: relative;
+    min-height: 80px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    color: #D6AD65;
+    font-size: 30px;
+    margin: 0;
+}
+
+header nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 45px;
+    margin: 0;
+    padding: 0;
+}
+
+header a {
+    color: #E9E1D1;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+header a:hover {
+    color: #D6AD65;
+}
+
+/* PRESENTACIÓN */
+
+.presentacion {
+    text-align: center;
+    padding-top: 130px;
+}
+
+.presentacion h2 {
+    color: #D6AD65;
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.presentacion p {
+    color: #E9E1D1;
+    font-size: 22px;
+}
+
+.presentacion a {
+    display: inline-block;
+    color: #111116;
+    background-color: #D6AD65;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* TARJETAS */
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 120px auto 60px;
+    width: 80%;
+}
+
+.tarjeta {
+    background-color: rgba(10, 12, 20, 0.9);
+    border: 1px solid #B88B4E;
+    padding: 30px 25px;
+    text-align: center;
+    width: 33%;
+    min-height: 150px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.tarjeta h3 {
+    color: #D6AD65;
+    font-size: 22px;
+}
+
+.tarjeta p {
+    color: #E9E1D1;
+    font-size: 16px;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: rgba(10, 12, 20, 0.9);
+    border-top: 1px solid #B88B4E;
+    padding: 40px 10% 20px;
+}
+
+.pie-contenido {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.pie-contenido div {
+    width: 33%;
+}
+
+.pie-contenido h3 {
+    color: #D6AD65;
+    font-size: 20px;
+}
+
+.pie-contenido p {
+    color: #E9E1D1;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(184, 139, 78, 0.4);
+    padding-top: 20px;
+    margin-top: 30px;
+    color: #B8B0A3;
+    font-size: 14px;
+}
+
+
+/* SECCIÓN DE VÍDEO */
+
+.seccion-video {
+    width: 80%;
+    margin: 80px auto;
+    padding: 35px;
+    text-align: center;
+    background-color: rgba(10, 12, 20, 0.9);
+    border: 1px solid #B88B4E;
+    border-radius: 12px;
+}
+
+.seccion-video h2 {
+    color: #D6AD65;
+    font-size: 32px;
+}
+
+.seccion-video p {
+    color: #E9E1D1;
+    font-size: 18px;
+}
+
+.contenedor-video {
+    width: 80%;
+    max-width: 800px;
+    margin: 30px auto 0;
+}
+
+.contenedor-video iframe {
+    width: 80%;
+    aspect-ratio: 16 / 9;
+    border: 2px solid #B88B4E;
+    border-radius: 8px;
+}
+
+
+/* ENLACE EXTERNO */
+
+.enlace-externo {
+    width: 80%;
+    margin: 60px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: rgba(10, 12, 20, 0.9);
+    border: 1px solid #B88B4E;
+    border-radius: 12px;
+}
+
+.enlace-externo h2 {
+    color: #D6AD65;
+}
+
+.enlace-externo p {
+    color: #E9E1D1;
+    font-size: 18px;
+}
+
+.enlace-externo a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background-color: #D6AD65;
+    color: #111116;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.enlace-externo a:hover {
+    background-color: #B88B4E;
+}
+
+
+/* CATÁLOGO DE CRIATURAS */
+
+.catalogo {
+    width: 85%;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.catalogo h2 {
+    color: #D6AD65;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.catalogo p {
+    color: #E9E1D1;
+    font-size: 19px;
+    margin-bottom: 40px;
+}
+
+.contenedor-criaturas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    width: 85%;
+    margin: 50px auto;
+}
+
+.tarjeta {
+    background-color: rgba(10, 12, 20, 0.9);
+    border: 1px solid #B88B4E;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+}
+
+.tarjeta p {
+    color: #E9E1D1;
+    font-size: 16px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}
+
+/* TARJETAS DESTACADAS */
+
+.destacada {
+    border: 2px solid #D6AD65;
+    box-shadow: 0 0 12px rgba(214, 173, 101, 0.4);
+    text-decoration: none;
+    color: #E9E1D1;
+    transition: 0.3s;
+}
+
+.destacada h3 {
+    color: #D6AD65;
+}
+
+.destacada:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 22px rgba(214, 173, 101, 0.8);
+    background-color: rgba(30, 25, 20, 0.95);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* FICHAS DE CRIATURAS */
+
+.ficha-criatura {
+    width: 80%;
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: rgba(10, 12, 20, 0.9);
+    border: 1px solid #B88B4E;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.ficha-criatura h2 {
+    color: #D6AD65;
+    font-size: 45px;
+    margin-bottom: 30px;
+}
+
+.ficha-criatura img {
+    width: 60%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #B88B4E;
+}
+
+.ficha-criatura h3 {
+    color: #D6AD65;
+    font-size: 25px;
+    margin-top: 35px;
+}
+
+.ficha-criatura p {
+    color: #E9E1D1;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.ficha-criatura a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background-color: #D6AD65;
+    color: #111116;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.ficha-criatura a:hover {
+    background-color: #B88B4E;
+}
+
+.ficha-criatura ul {
+    width: fit-content;
+    margin: 0 auto;
+    padding-left: 25px;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 18px;
+    color: #E9E1D1;
+}
+
+
+/* TABLA DE CRIATURAS */
+.tabla-criatura {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    color: #E9E1D1;
+    font-size: 17px;
+}
+
+.tabla-criatura th {
+    background-color: #B88B4E;
+    color: #111116;
+    padding: 15px;
+}
+
+.tabla-criatura td {
+    border: 1px solid #B88B4E;
+    padding: 12px;
+}
+
+.tabla-criatura tr:nth-child(even) {
+    background-color: rgba(184, 139, 78, 0.15);
+}
+
+
+/* FORMULARIO DE CONTACTO */
+
+.formulario {
+    width: 70%;
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: rgba(10, 12, 20, 0.9);
+    border: 1px solid #B88B4E;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.formulario h2 {
+    color: #D6AD65;
+    font-size: 35px;
+}
+
+.formulario p {
+    color: #E9E1D1;
+    font-size: 18px;
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    border: 2px solid #B88B4E;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.formulario label {
+    color: #E9E1D1;
+    text-align: left;
+}
+
+.formulario input:not([type="radio"]),
+.formulario textarea {
+    padding: 12px;
+    border: 2px solid #777;
+    border-radius: 5px;
+    background-color: #171923;
+    color: white;
+    font-size: 16px;
+}
+
+/* CAMPOS VÁLIDOS */
+
+.formulario input:valid,
+.formulario textarea:valid {
+    border-color: #4CAF50;
+}
+
+/* CAMPOS INCORRECTOS */
+
+.formulario input:not([type="radio"]):not(:placeholder-shown):invalid,
+.formulario textarea:not(:placeholder-shown):invalid {
+    border-color: #E53935;
+}
+
+/* BOTÓN */
+
+.formulario button {
+    padding: 13px;
+    margin-top: 15px;
+    background-color: #D6AD65;
+    color: #111116;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario button:hover {
+    background-color: #B88B4E;
+}
+
+/* ESTADO GENERAL DEL FORMULARIO */
+
+.formulario form:valid {
+    border-color: #4CAF50;
+}
+
+.formulario form:invalid {
+    border-color: #E53935;
+}
+
+
+/* DISEÑO ADAPTABLE */
+
+@media (max-width: 900px) {
+
+    .contenedor-criaturas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ficha-criatura {
+        width: 90%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    header nav {
+        position: static;
+        transform: none;
+    }
+
+    header ul {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .presentacion h2 {
+        font-size: 40px;
+    }
+
+    .contenedor-criaturas {
+        grid-template-columns: 1fr;
+        width: 95%;
+    }
+
+    .tarjetas {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+
+    .ficha-criatura {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .ficha-criatura img {
+        width: 100%;
+    }
+
+    .tabla-criatura {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .formulario {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .pie-contenido {
+        flex-direction: column;
+    }
+
+    .pie-contenido div {
+        width: 100%;
+    }
+
+}

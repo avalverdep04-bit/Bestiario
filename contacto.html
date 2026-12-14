@@ -1,0 +1,97 @@
+
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto | Bestiario</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>BESTIARIO</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="criaturas.html">Criaturas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="formulario">
+
+            <h2>Contacta con nosotros</h2>
+
+            <p>¿Tienes alguna duda o sugerencia sobre nuestro bestiario?</p>
+
+            <form>
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre"
+                    pattern="[A-Za-zÁÉÍÓÚáéíóúÑñÜü ]{2,40}"
+                    placeholder="Introduce tu nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo"
+                    pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+                    placeholder="ejemplo@gmail.com" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono"
+                    pattern="[0-9]{9}"
+                    placeholder="123456789" required>
+
+                <p>Motivo del mensaje:</p>
+
+                <input type="radio" id="duda" name="motivo" value="Duda" required>
+                <label for="duda">Duda</label>
+
+                <input type="radio" id="sugerencia" name="motivo" value="Sugerencia">
+                <label for="sugerencia">Sugerencia</label>
+
+                <input type="radio" id="error" name="motivo" value="Error">
+                <label for="error">Comunicar un error</label>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje"
+                    placeholder="Escribe aquí tu mensaje..." required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="pie-contenido">
+
+            <div>
+                <h3>BESTIARIO</h3>
+                <p>Un viaje por el mundo de las criaturas mágicas.</p>
+            </div>
+
+            <div>
+                <h3>Sobre el proyecto</h3>
+                <p>Enciclopedia dedicada a descubrir criaturas extraordinarias.</p>
+            </div>
+
+            <div>
+                <h3>Información</h3>
+                <p>Proyecto educativo de HTML5 y CSS3.</p>
+                <p>Web no oficial, creada por fans.</p>
+            </div>
+
+        </div>
+
+        <p class="copyright">© 2026 Bestiario. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
